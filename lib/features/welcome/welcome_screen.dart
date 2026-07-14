@@ -1,3 +1,4 @@
+import '../home/home_screen.dart';
 import 'package:flutter/material.dart';
 
 class WelcomeScreen extends StatelessWidget {
@@ -42,9 +43,14 @@ class WelcomeScreen extends StatelessWidget {
                 width: 220,
                 height: 55,
                 child: ElevatedButton(
-                  onPressed: () {
-                    
-                  },
+               onPressed: () {
+                Navigator.push(
+                  context,
+                 MaterialPageRoute(
+                 builder: (context) => const HomeScreen(),
+                      ),
+                    );
+                   },
                   child: const Text("Get Started"),
                 ),
               ),
